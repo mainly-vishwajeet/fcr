@@ -8,7 +8,7 @@
 
 **A beautiful, modern web application to generate business remarks quickly and efficiently**
 
-[Live Demo](https://mainly-vishwajeet.github.io/fcr/) | [Report Bug](https://github.com/mainly-vishwajeet/fcr/issues) | [Request Feature](https://github.com/mainly-vishwajeet/fcr/issues)
+[Live Demo](https://flexifcr.netlify.app/)
 
 </div>
 
@@ -27,16 +27,12 @@
 
 ## 🎨 Screenshots
 
-### Light Mode
-![Light Mode](https://via.placeholder.com/800x400/8b5cf6/ffffff?text=Light+Mode)
-
-### Dark Mode
-![Dark Mode](https://via.placeholder.com/800x400/1a1a2e/ffffff?text=Dark+Mode)
+![Flexi Remarks Helper](https://via.placeholder.com/800x400/1a1a2e/ffffff?text=Flexi+Remarks+Helper)
 
 ## 🚀 Quick Start
 
 ### Option 1: Use Online
-Simply visit the [Live Demo](https://mainly-vishwajeet.github.io/fcr/)
+Simply visit the [Live Demo](https://flexifcr.netlify.app/)
 
 ### Option 2: Run Locally
 
